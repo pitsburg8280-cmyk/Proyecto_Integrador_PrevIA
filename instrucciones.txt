@@ -1,0 +1,254 @@
+Proyecto · Proyecto Integrador
+Proyecto Integrador
+
+Tema: Plan integral de lanzamiento de una solución de inteligencia artificial innovadora aplicada a un dominio profesional real.
+
+Cómo hacer tu proyecto
+PROPÓSITO GENERAL
+Plan integral de lanzamiento de una solución de inteligencia artificial innovadora aplicada a un dominio profesional real.
+
+El proyecto debe desarrollarse como un documento académico-estratégico de carácter profesional, que simule una propuesta de negocio y una arquitectura técnica destinada a un comité ejecutivo o un fondo de inversión tecnológica. Debe incluir obligatoriamente las siguientes secciones:
+
+ESTRUCTURA DEL PROYECTO
+1) Executive Summary: Síntesis estratégica de una página que capture la oportunidad de mercado, la solución propuesta, la ventaja competitiva y la petición de recursos (presupuesto y equipo).
+2) Análisis de la Oportunidad y Viabilidad: Descripción del problema de negocio o social atacado, análisis de mercado objetivo, estudio de viabilidad técnica (disponibilidad de datos, estado del arte algorítmico), viabilidad económica (estimación de TCO y ROI a 3 años) y viabilidad ética-regulatoria inicial.
+3) Arquitectura de la Solución: Diagrama y descripción textual de la arquitectura end-to-end (ingesta, almacenamiento, procesamiento, modelado, serving, consumo). Justificación tecnológica de cada componente y decisión arquitectónica crítica (cloud vs. edge, batch vs. real-time, microservicios vs. monolito).
+4) Estrategia de Datos y Desarrollo del Modelo: Descripción del dataset requerido, estrategia de adquisición y gobernanza, pipeline de preprocesamiento, selección del algoritmo o arquitectura de Deep Learning con justificación comparativa, estrategia de validación, y métricas de éxito vinculadas a KPIs de negocio.
+5) Plan de MLOps y Despliegue: Especificación del pipeline de CI/CD para ML, estrategia de despliegue (Canary, A/B testing), arquitectura de monitoreo (data drift, concept drift), plan de retraining automatizado, y criterios de rollback.
+6) Estrategia de Lanzamiento y Modelo de Negocio: Business Model Canvas adaptado, estrategia de adopción del mercado, plan de go-to-market (fases: pilot, early adopters, escalamiento), y análisis de moats competitivos sostenibles.
+7) Marco Ético y de Gobernanza: Evaluación de riesgos de sesgo, plan de explicabilidad y transparencia, análisis de cumplimiento regulatorio aplicable (GDPR, regulaciones sectoriales), y propuesta de model card o documento de transparencia pública.
+8) Hoja de Ruta y Conclusiones: Cronograma de ejecución de 12-18 meses, identificación de riesgos críticos y mitigaciones, y reflexión final sobre el impacto proyectado de la solución.
+
+Enfoque aplicado y justificación estratégica:
+El proyecto no requiere la implementación de código ejecutable (aunque puede incluirse como anexo opcional), pero exige un rigor conceptual y estratégico equivalente al de una propuesta de venture capital o un informe de consultoría de alto nivel. Se valorará la coherencia entre la arquitectura técnica y la estrategia de negocio, la profundidad del análisis de viabilidad multidimensional, la sofisticación del plan de MLOps, la madurez de la reflexión ética, y la calidad comunicativa de la presentación ejecutiva. La solución propuesta debe ser innovadora pero creíble, ambiciosa pero técnicamente fundamentada.
+
+¿QUÉ ENTREGARÉ?
+1) Un documento con portada, introducción, desarrollo de cada punto de la estructura, conclusiones y referencias en formato APA, séptima edición.
+2) Material de apoyo: esquemas, diagramas, tablas, infografías o presentación.
+
+¿CÓMO LO REALIZARÉ?
+Eliges una de las diez modalidades disponibles y entregas en ese formato. Sea cual sea, se califica con la misma rúbrica.
+
+Con qué se califica · 6 criterios, 100 puntos
+▴
+Dominio conceptual
+Entiende y usa bien los conceptos
+25 pts
+Aplicación práctica
+Los lleva a una situación real
+25 pts
+Creatividad e innovación
+Aporta una mirada propia
+20 pts
+Presentación y orden
+Se entiende, está bien estructurado
+15 pts
+Uso de multimedia
+Integra el recurso que pide su modalidad
+10 pts
+Redacción y referencias
+Escribe bien y cita sus fuentes
+
+1 · Elige cómo lo vas a entregar (dime que opción eliges para entregar, para tocar el recuadro y decirte las indicaciones de la opción que elijas)
+
+Proyecto Multimedia Profesional
+Explica el tema con un video propio, apoyado en un documento y una infografía.
+
+Investigación Aplicada
+Plantea un problema, revisa lo que se ha escrito y propone algo.
+
+Estudio de Caso
+Un caso real o generado con IA, analizado con las teorías del módulo.
+
+Podcast o Cápsula de Audio
+Explica el tema en audio, con fundamento y aplicación real.
+
+Portafolio Digital
+Reúne las evidencias de las cuatro semanas y reflexiona sobre lo aprendido.
+
+Proyecto con IA
+Usa herramientas de IA para crear una solución, y reflexiona sobre su uso.
+
+Simulación o Rol Profesional
+Recrea un caso real tomando decisiones como profesional.
+
+Propuesta de Intervención o Mejora
+Diagnostica una situación y propone cómo mejorarla.
+
+Prototipo o Producto Digital
+Construye algo que funcione y explica cómo lo hizo.
+
+Ensayo Académico Argumentado
+Defiende una postura con evidencia y fuentes.
+
+2 · Sube tu trabajo
+Arrastra tu archivo aquí
+PDF, Word, PowerPoint, audio o imagen · hasta 50 MB
+o
+Pega un enlace
+https://youtube.com/…  ·  https://drive.google.com/…
+Para videos es lo mejor: súbelo a YouTube o Drive y pega aquí la dirección.
+
+3. la portada debe tener el logo de la universidad como se muestra en portada.png
+
+4. puedes usar como guía esta rubrica de trabajo final de otra universidad para hacer un proyecto excelente:
+
+Rúbrica Trabajo Final
+Criterios	Calificaciones	Puntos
+Diagnóstico de la propuesta
+
+Excelente:
+Analiza con profundidad el problema original que la organización intentaba resolver. Evalúa críticamente si el uso de IA generativa aportaba valor real al negocio y analiza rigurosamente si las tareas asignadas a la tecnología estaban dentro de sus capacidades reales.
+20 pts
+
+Destacado:
+Comprende adecuadamente el problema original y evalúa el valor esperado de la IA generativa, aunque el análisis de su pertinencia tecnológica es menos profundo.
+12 pts
+
+Habilitado:
+Describe el problema que la organización intentaba resolver, pero el análisis estratégico es limitado o poco crítico.
+6 pts
+
+En desarrollo:
+Presenta una descripción superficial del problema y no evalúa adecuadamente si la IA era la herramienta apropiada.
+3 pts
+
+No logrado:
+No analiza el problema inicial de la organización ni evalúa por qué se decidió implementar la IA en ese contexto
+0 pts
+20/20 pts
+Diagnóstico del fallo técnico-ético
+
+Excelente:
+Diagnostica con precisión la causa del fallo diferenciando correctamente entre alucinaciones del modelo, sesgos en los datos o problemas derivados de la opacidad algorítmica. Integra dimensiones técnicas y éticas del problema.
+20 pts
+
+Destacado:
+Identifica adecuadamente la naturaleza del fallo y su impacto ético, aunque la explicación técnica del origen del problema es menos rigurosa.
+12 pts
+
+Habilitado:
+Reconoce que existió un problema técnico o ético, pero confunde conceptos o utiliza el vocabulario técnico de manera imprecisa.
+6 pts
+
+En desarrollo:
+Describe el error de forma superficial sin explicar su causa técnica ni su dimensión ética.
+3 pts
+
+No logrado:
+No presenta un diagnóstico del fallo técnico ni de sus implicancias éticas.
+0 pts
+20/20 pts
+Análisis cognitivo y organizacional
+
+Excelente:
+Analiza profundamente el comportamiento humano en la interacción con la tecnología, identificando fenómenos como sesgo de automatización, sobreconfianza tecnológica o resistencias organizacionales. Evalúa críticamente la planificación del despliegue de la tecnología.
+20 pts
+
+Destacado:
+Analiza el comportamiento humano y menciona factores organizacionales relevantes, aunque el análisis del proceso de adopción tecnológica es menos detallado.
+12 pts
+
+Habilitado:
+Reconoce problemas de confianza o adopción tecnológica, pero sin aplicar marcos conceptuales del curso.
+6 pts
+
+En desarrollo:
+El análisis se centra casi exclusivamente en la tecnología, ignorando los factores humanos y organizacionales.
+3 pts
+
+No logrado:
+No analiza el comportamiento humano ni el contexto organizacional del caso.
+0 pts
+20/20 pts
+Plan de rediseño estratégico
+
+Excelente:
+Propone un rediseño estratégico sólido desde el rol de Chief AI Officer. Integra gobernanza de IA, explicabilidad de modelos, control humano y redefinición de responsabilidades organizacionales para mitigar riesgos y mejorar la toma de decisiones.
+20 pts
+
+Destacado:
+Presenta un plan de rediseño coherente que incluye mecanismos de control humano y gobernanza, aunque con menor profundidad estratégica o técnica.
+12 pts
+
+Habilitado:
+Propone mejoras generales en el uso de la tecnología, pero sin desarrollar plenamente un modelo de gobernanza o rediseño organizacional.
+6 pts
+
+En desarrollo:
+Presenta propuestas poco viables o que no abordan las causas reales del problema.
+3 pts
+
+No logrado:
+No propone rediseño ni soluciones estratégicas para el caso analizado.
+0 pts
+20/20 pts
+Uso de fuentes
+
+Excelente:
+Utiliza 3 o más fuentes pertinentes académicamente y atingentes a las temáticas trabajadas, correctamente citadas en APA 7ª edición.
+10 pts
+
+Destacado:
+Utiliza al menos dos fuentes pertinentes correctamente citadas.
+8 pts
+
+Habilitado:
+Utiliza al menos una fuente académica pertinente.
+6 pts
+
+En desarrollo:
+Utiliza fuentes poco pertinentes o con errores de citación.
+4 pts
+
+No logrado:
+No utiliza fuentes pertinentes académicamente ni atingentes a las temáticas trabajadas.
+0 pts
+10/10 pts
+Cumplimiento de normas de plazo, forma y estructura
+
+Excelente:
+Cumple completamente con las normas de formato, extensión, estructura y plazo de entrega establecidas en la guía.
+5 pts
+
+Destacado:
+Cumple la mayoría de las normas formales con mínimas omisiones.
+3 pts
+
+Habilitado:
+Cumple parcialmente las normas de formato o estructura.
+1.5 pts
+
+En desarrollo:
+Presenta incumplimientos significativos de las normas formales.
+0.75 pts
+
+No logrado:
+No cumple las normas establecidas para la actividad.
+0 pts
+5/5 pts
+Redacción y ortografía
+
+Excelente:
+Presenta redacción clara, precisa y sin errores de ortografía, utilizando lenguaje técnico adecuado.
+5 pts
+
+Destacado:
+Presenta redacción adecuada con mínimos errores que no afectan la comprensión.
+3 pts
+
+Habilitado:
+Presenta varios errores de redacción u ortografía que dificultan parcialmente la lectura.
+1.5 pts
+
+En desarrollo:
+Presenta numerosos errores que afectan la comprensión del documento.
+0.75 pts
+
+No logrado:
+Se incurre en faltas ortográficas y/o errores de redacción en reiteradas ocasiones, lo que hace imposible lectura y comprensión de sus ideas.
+0 pts
+5/5 pts
+
+5. vamos hacer el proyecto con su código ejecutable y su streamlit
+
